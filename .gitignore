@@ -1,0 +1,6 @@
+out/
+*.class
+expenses.csv
+.idea/
+*.iml
+.DS_Store
