@@ -1,4 +1,4 @@
-# 💸 Expense Tracker CLI
+#  Expense Tracker CLI
 
 A lightweight command-line expense tracker built in Java. Tracks your spending by category, persists data locally via CSV, and gives you a quick monthly summary — no database, no dependencies, just Java.
 
